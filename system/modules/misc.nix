@@ -2,6 +2,6 @@
 
 {
   console = {
-     keyMap = "fr_CH";
+     keyMap = "de";
   };
 }

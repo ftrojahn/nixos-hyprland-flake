@@ -15,7 +15,6 @@
       enable = true;
       xkb = {
         layout = "de";
-        variant = "latin1-nodeadkeys";
       };
 
       windowManager.i3 = {

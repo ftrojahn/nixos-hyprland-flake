@@ -1,7 +1,7 @@
 { config, ... }:
 
 let
-  dotfiles = config.lib.file.mkOutOfStoreSymlink "/home/lrobert/Documents/nixos-hyprland-flake/home/config";
+  dotfiles = config.lib.file.mkOutOfStoreSymlink "/home/falko/Documents/nixos-hyprland-flake/home/config";
 in
 {
   xdg.configFile = {

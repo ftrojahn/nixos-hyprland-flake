@@ -11,10 +11,9 @@
 
   # Configure keymap in X11
   services.xserver.xkb = {
-    layout = "ch";
-    variant = "fr";
+    layout = "de";
   };
 
   # Configure console keymap
-  console.keyMap = "fr_CH";
+  console.keyMap = "de";
 }
