@@ -6,6 +6,7 @@
     ./disk-config.nix
     ./modules 
   ];
+  nix.settings.trusted-users = [ "falko" "root" ];
 
   boot.loader.systemd-boot = {
     enable = true;
