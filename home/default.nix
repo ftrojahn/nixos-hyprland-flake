@@ -1,12 +1,12 @@
-{ config, pkgs, lib, inputs, ... }:
+{ config, pkgs, pkgs-unstable, lib, inputs, ... }:
 
 {
   imports = [
     ./user
   ];
   
-  home.username = "lrobert";
-  home.homeDirectory = "/home/lrobert";
-  home.stateVersion = "24.05";
+  home.username = "falko";
+  home.homeDirectory = "/home/falko";
+  home.stateVersion = "25.05";
 }
 

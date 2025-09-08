@@ -21,10 +21,10 @@ in
   		enable = true;
   		autosuggestion.enable = true;
   		syntaxHighlighting.enable = true;
-  		initExtra = '' 
-        eval "$(zoxide init --cmd cd zsh)" && 
-        export PATH="$PATH:/home/lrobert/.dotnet/tools"
-      ''; 
+  		initExtra = ''
+        eval "$(zoxide init --cmd cd zsh)" &&
+        export PATH="$PATH:/home/falko/.dotnet/tools"
+      '';
   		shellAliases = myAliases;
   		oh-my-zsh = {
   			enable = true;

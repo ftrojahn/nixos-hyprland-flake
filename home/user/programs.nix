@@ -5,7 +5,7 @@
   programs.broot.enable = true;
   programs.eza.enable = true;
   programs.fd.enable = true;
-  
+
   programs.firefox = {
     enable = true;
     policies = {
@@ -51,6 +51,19 @@
     settings = builtins.fromJSON (builtins.unsafeDiscardStringContext (builtins.readFile ../config/oh-my-posh/config.json));
   };
 
+    profiles.falko = {
+        extensions = with inputs.firefox-addons.packages."x86_64-linux"; [
+            bypass-paywalls-clean
+            darkreader
+            facebook-container
+            i-dont-care-about-cookies
+            proton-pass
+            to-google-translate
+            view-image
+            ublock-origin
+            youtube-shorts-block
+        ];
+    };
   # programs.rofi = {
   #   enable = true;
   # };
