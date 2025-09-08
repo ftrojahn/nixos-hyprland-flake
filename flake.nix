@@ -14,14 +14,9 @@
             inputs.nixpkgs.follows = "nixpkgs";
         };
 
-        lanzaboote = {
-            url = "github:nix-community/lanzaboote/v0.3.0";
-
-            inputs.nixpkgs.follows = "nixpkgs";
-        };
     };
 
-    outputs = { self, nixpkgs, nixpkgs-unstable, disko, home-manager, lanzaboote, ... }@inputs:
+    outputs = { self, nixpkgs, nixpkgs-unstable, disko, home-manager, ... }@inputs:
 	let 
 	    lib = nixpkgs.lib;
 	    system = "x86_64-linux";
@@ -34,7 +29,6 @@
 				modules = [
                     ./system/configuration.nix 
                     disko.nixosModules.disko
-                    lanzaboote.nixosModules.lanzaboote 
 				];
                 specialArgs = {
                     inherit pkgs-unstable;

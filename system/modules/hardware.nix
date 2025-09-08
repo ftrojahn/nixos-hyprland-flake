@@ -2,12 +2,10 @@
 
 {
  hardware = {
-    bluetooth.enable = true;
+    bluetooth.enable = false;
 
-	opengl = {
+	graphics = {
 		enable = true;
-		driSupport = true;
-		driSupport32Bit = true;
 	};
  };
 }
