@@ -1,5 +1,5 @@
 { ... }:
 
 {
-    time.timeZone = "Europe/Zurich";
+  time.timeZone = "Europe/Berlin";
 }

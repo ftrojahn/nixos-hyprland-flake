@@ -14,11 +14,9 @@
     xserver = {
       enable = true;
       xkb = {
-        layout = "ch";
-        variant = "fr";
+        layout = "de";
+        variant = "latin1-nodeadkeys";
       };
-
-      videoDrivers = ["nvidia"];
 
       windowManager.i3 = {
         enable = true;

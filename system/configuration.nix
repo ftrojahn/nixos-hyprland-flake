@@ -7,8 +7,13 @@
     ./modules 
   ];
 
+  boot.loader.systemd-boot = {
+    enable = true;
+    configurationLimit = 10;
+  };
+  boot.loader.efi.canTouchEfiVariables = true;
 
-  time.timeZone = "Europe/Berlin";
+  # time.timeZone = "Europe/Berlin";
 
   # Use systemd for networking
   services.resolved.enable = true;
@@ -27,10 +32,10 @@
     "de_DE.UTF-8/UTF-8"
     "en_US.UTF-8/UTF-8"
   ];
-  i18n.defaultLocale = "de_DE.UTF-8";
+  # i18n.defaultLocale = "de_DE.UTF-8";
 
   # Configure console keymap
-  console.keyMap = "de-latin1-nodeadkeys";
+  # console.keyMap = "de-latin1-nodeadkeys";
 
   users.mutableUsers = true; # the password defined here will only be set when the user is created for the first time
   security.sudo.wheelNeedsPassword = false;
@@ -45,7 +50,7 @@
     extraGroups = [ "wheel" ];
     # https://mynixos.com/nixpkgs/option/users.users.%3Cname%3E.initialPassword
     initialHashedPassword = "$y$j9T$lAoYaQmKdo2WXN6zIdh1T1$Cwz2kVY3MTPPXSkvpbe4YBgvS.O5P50AG8r7gxd2Xn6";  # random - just set it over ssh?
-    shell = pkgs.bash;
+    # shell = pkgs.bash;
     packages = with pkgs; [];
   };
 
