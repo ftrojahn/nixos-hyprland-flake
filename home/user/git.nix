@@ -1,6 +1,6 @@
 let
-  userName = "gpskwlkr";
-  email = "giorgi.anakidze@outlook.com";
+  userName = "Falko Trojahn";
+  email = "support@trojahn.de";
 in
 {
     programs.git = {

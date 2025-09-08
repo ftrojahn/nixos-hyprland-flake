@@ -1,5 +1,5 @@
 {
-    description = "gpskwlkr NixOS";
+    description = "falko NixOS";
 
     inputs = {
 	    nixpkgs.url = "github:NixOS/nixpkgs/nixos-23.11";
@@ -39,7 +39,7 @@
         };
 
 		homeConfigurations = {
-			gpskwlkr = home-manager.lib.homeManagerConfiguration {
+			falko = home-manager.lib.homeManagerConfiguration {
 				inherit pkgs;
 				modules = [ ./home ];
                 extraSpecialArgs = {

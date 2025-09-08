@@ -1,2 +1,2 @@
-require("gpskwlkr.core")
-require("gpskwlkr.lazy")
+require("falko.core")
+require("falko.lazy")

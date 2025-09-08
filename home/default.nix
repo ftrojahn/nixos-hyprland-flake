@@ -5,8 +5,8 @@
     ./user
   ];
   
-  home.username = "gpskwlkr";
-  home.homeDirectory = "/home/gpskwlkr";
-  home.stateVersion = "23.11";
+  home.username = "falko";
+  home.homeDirectory = "/home/falko";
+  home.stateVersion = "25.05";
 }
 

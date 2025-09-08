@@ -27,7 +27,7 @@ in
             source ~/.p10k.zsh && 
             eval "$(zoxide init --cmd cd zsh)" && 
 
-            export PATH="$PATH:/home/gpskwlkr/.dotnet/tools"
+            export PATH="$PATH:/home/falko/.dotnet/tools"
         ''; 
 		shellAliases = myAliases;
 		oh-my-zsh = {
