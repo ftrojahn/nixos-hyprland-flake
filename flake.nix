@@ -2,8 +2,10 @@
     description = "falko NixOS";
 
     inputs = {
-	    nixpkgs.url = "github:NixOS/nixpkgs/nixos-23.11";
+	    nixpkgs.url = "github:NixOS/nixpkgs/nixos-25.05";
         nixpkgs-unstable.url = "nixpkgs/nixos-unstable";
+    disko.url = "github:nix-community/disko";
+    # Use the same version as nixpkgs
         home-manager.url = "github:nix-community/home-manager/release-23.11";
         home-manager.inputs.nixpkgs.follows = "nixpkgs";
 
@@ -19,7 +21,7 @@
         };
     };
 
-    outputs = { self, nixpkgs, nixpkgs-unstable, home-manager, lanzaboote, ... }@inputs:
+    outputs = { self, nixpkgs, nixpkgs-unstable, disko, home-manager, lanzaboote, ... }@inputs:
 	let 
 	    lib = nixpkgs.lib;
 	    system = "x86_64-linux";
@@ -31,12 +33,14 @@
                 inherit system;
 				modules = [
                     ./system/configuration.nix 
+                    disko.nixosModules.disko
                     lanzaboote.nixosModules.lanzaboote 
 				];
                 specialArgs = {
                     inherit pkgs-unstable;
                 };
         };
+        formatter.${system} = pkgs.nixfmt-tree;
 
 		homeConfigurations = {
 			falko = home-manager.lib.homeManagerConfiguration {
